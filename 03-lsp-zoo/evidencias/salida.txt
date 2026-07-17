@@ -1,0 +1,44 @@
+Compilando módulo LSP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.solid:lsp-zoo >--------------------------
+[INFO] Building lsp-zoo 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ lsp-zoo ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ lsp-zoo ---
+[INFO] skip non existing resourceDirectory /home/mauros/clean-code-review/actividad-solid/03-lsp-zoo/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ lsp-zoo ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 17] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.577 s
+[INFO] Finished at: 2026-07-17T03:07:22-05:00
+[INFO] ------------------------------------------------------------------------
+Ejecutando módulo LSP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< com.solid:lsp-zoo >--------------------------
+[INFO] Building lsp-zoo 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ lsp-zoo ---
+--- Ejecución con Principio LSP Aplicado ---
+[Loro]
+El loro está comiendo semillas.
+El loro está volando entre los árboles.
+
+[Pingüino]
+El pingüino está comiendo peces.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.270 s
+[INFO] Finished at: 2026-07-17T03:07:23-05:00
+[INFO] ------------------------------------------------------------------------

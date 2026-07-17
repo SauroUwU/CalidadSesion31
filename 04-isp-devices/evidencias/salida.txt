@@ -1,0 +1,45 @@
+Compilando módulo ISP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.solid:isp-devices >------------------------
+[INFO] Building isp-devices 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ isp-devices ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ isp-devices ---
+[INFO] skip non existing resourceDirectory /home/mauros/clean-code-review/actividad-solid/04-isp-devices/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ isp-devices ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 17] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.591 s
+[INFO] Finished at: 2026-07-17T03:08:35-05:00
+[INFO] ------------------------------------------------------------------------
+Ejecutando módulo ISP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.solid:isp-devices >------------------------
+[INFO] Building isp-devices 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ isp-devices ---
+--- Ejecución con Principio ISP Aplicado ---
+[Operario Humano]
+El humano está operando maquinaria pesada.
+El humano está en su hora de almuerzo.
+El humano está descansando.
+
+[Operario Robot]
+El robot está ensamblando componentes a alta velocidad.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.264 s
+[INFO] Finished at: 2026-07-17T03:08:36-05:00
+[INFO] ------------------------------------------------------------------------

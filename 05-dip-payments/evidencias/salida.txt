@@ -1,0 +1,41 @@
+Compilando módulo DIP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.solid:dip-payments >-----------------------
+[INFO] Building dip-payments 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ dip-payments ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ dip-payments ---
+[INFO] skip non existing resourceDirectory /home/mauros/clean-code-review/actividad-solid/05-dip-payments/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ dip-payments ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 17] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.611 s
+[INFO] Finished at: 2026-07-17T03:09:52-05:00
+[INFO] ------------------------------------------------------------------------
+Ejecutando módulo DIP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.solid:dip-payments >-----------------------
+[INFO] Building dip-payments 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ dip-payments ---
+--- Ejecución con Principio DIP Aplicado ---
+Procesando pago de $150.75 a través de PayPal.
+
+Procesando pago de $89.99 mediante Tarjeta de Crédito.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.266 s
+[INFO] Finished at: 2026-07-17T03:09:53-05:00
+[INFO] ------------------------------------------------------------------------

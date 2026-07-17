@@ -1,0 +1,41 @@
+Compilando módulo OCP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.solid:ocp-notifications >---------------------
+[INFO] Building ocp-notifications 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ ocp-notifications ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ ocp-notifications ---
+[INFO] skip non existing resourceDirectory /home/mauros/clean-code-review/actividad-solid/02-ocp-notifications/src/main/resources
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ ocp-notifications ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug target 17] to target/classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.631 s
+[INFO] Finished at: 2026-07-17T03:05:04-05:00
+[INFO] ------------------------------------------------------------------------
+Ejecutando módulo OCP...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.solid:ocp-notifications >---------------------
+[INFO] Building ocp-notifications 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- exec:3.6.3:java (default-cli) @ ocp-notifications ---
+--- Ejecución con Principio OCP Aplicado ---
+[EMAIL] Enviando: Bienvenido al sistema.
+[SMS] Enviando: Su código de verificación es 1234.
+[PUSH] Enviando: Tiene un nuevo mensaje en la plataforma.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.304 s
+[INFO] Finished at: 2026-07-17T03:05:05-05:00
+[INFO] ------------------------------------------------------------------------

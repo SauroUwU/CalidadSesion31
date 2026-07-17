@@ -1,0 +1,6 @@
+srp/UserRepository.class
+srp/User.class
+srp/EmailService.class
+srp/Main.class
+srp/EmailValidator.class
+srp/UserManager.class
